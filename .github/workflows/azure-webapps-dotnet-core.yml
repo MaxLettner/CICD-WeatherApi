@@ -94,7 +94,7 @@ jobs:
       - name: Smoke-Test der API
         uses: jtalk/url-health-check-action@v5
         with:
-          url: ${{ steps.deploy-to-webapp.outputs.webapp-url }}/WeatherForecast
+          url: ${{ steps.deploy-to-webapp.outputs.webapp-url }}/WeatherForecastXYZ
           # Azure swaps in the new container ~2 min after deploy (old one answers 404 meanwhile), so allow ~5 min
           max-attempts: 30
           retry-delay: 10s
